@@ -7,9 +7,9 @@ Welcome to the cecs327 ted branch!
 # What each core component does:
 ## Prime Generator
 
-#EvenFib 
+# EvenFib 
 
-#Next Larger Random Number
+# Next Larger Random Number
 
 
 
