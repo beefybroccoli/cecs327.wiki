@@ -1,8 +1,9 @@
-Welcome to the cecs327 ted branch!
+Welcome to the Server Programming ted branch!
 
 # The core components include:
 * PrimeGenerator
-*
+* Even Fib
+* Next Larger Random Number
 
 # What each core component does:
 ## Prime Generator
@@ -10,6 +11,8 @@ Welcome to the cecs327 ted branch!
 ## EvenFib 
 
 ## Next Larger Random Number
+
+
 
 
 
